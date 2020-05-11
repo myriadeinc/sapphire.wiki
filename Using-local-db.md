@@ -19,7 +19,7 @@ Here an example showing how to edit table contents for miners.
 - Navigate to Diamond -> Tables. Double click on `Miners` to show the miners table on the right pane of the window.
 - In the right pane, table properties can be set under the `Properties` tab. Click on that tab, then the `Columns` tab. Notice that some the checkbox for `Not Null` has been checked for some columns. 
 - Table data can be changed under the `Data` tab. Click on the `Data` tab.
-- At the bottom of the pane, click on the icon: to add a new row. Make sure that the columns that have been marked as `Not Null` have values.
+- At the bottom of the pane, click on the icon: ![](https://i.ibb.co/r7m1c0C/Screenshot-from-2020-05-11-09-34-03.png) to add a new row. Make sure that the columns that have been marked as `Not Null` have values.
 - You can change specific info for exisitng rows by double clicking on the cell.
 
 ## Forcing a database update
