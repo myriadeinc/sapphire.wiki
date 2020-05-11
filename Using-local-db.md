@@ -22,8 +22,8 @@ Here an example showing how to edit table contents for miners.
 - At the bottom of the pane, click on the icon: ![](https://i.ibb.co/r7m1c0C/Screenshot-from-2020-05-11-09-34-03.png) to add a new row. Make sure that the columns that have been marked as `Not Null` have values.
 - You can change specific info for exisitng rows by double clicking on the cell.
 
-## Forcing a database update
-There is an endpoint in the Emerald directory to do this. `<emeraldURL>/v1/internal/forceData` receives POST requests of the form:
+## Test endpoint
+There is an endpoint in the Emerald directory to do manually add data to the Miners database. `<emeraldURL>/v1/internal/forceData` receives POST requests of the form:
 ```
 {
 	"minerId":<String>,
