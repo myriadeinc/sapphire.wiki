@@ -16,7 +16,7 @@ Return: The miner data of the miner with the corresponding ID, in JSON format.
 ```
 
 **Get miner credits**  
-[post] <sapphireURL>/v1/getMinerInfo
+[post] <sapphireURL>/v1/getMinerCredits
 Params: {id: string}
 Return: The credits associated with the miner
 ```json
