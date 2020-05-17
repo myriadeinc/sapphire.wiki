@@ -2,9 +2,9 @@ Web gets information from Emerald via the API provided by Sapphire. As such, Sap
 
 # Miner Metrics
 **Get miner info**  
-[post] <sapphireURL>/v1/getMinerInfo
-Params: {id: string}
-Return: The miner data of the miner with the corresponding ID, in JSON format.
+[post] <sapphireURL>/v1/getMinerInfo  
+Params: {id: string}  
+Return: The miner data of the miner with the corresponding ID, in JSON format.  
 ```json
 {
   "id": "4e855d16-4bee-4a3e-8002-a064acdd987a",
@@ -16,9 +16,9 @@ Return: The miner data of the miner with the corresponding ID, in JSON format.
 ```
 
 **Get miner credits**  
-[post] <sapphireURL>/v1/getMinerCredits
-Params: {id: string}
-Return: The credits associated with the miner
+[post] <sapphireURL>/v1/getMinerCredits  
+Params: {id: string}  
+Return: The credits associated with the miner  
 ```json
 [
   {
